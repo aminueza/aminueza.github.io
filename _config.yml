@@ -1,8 +1,8 @@
 # Site Settings
 title: Amanda Souza
-tagline: Senior SRE & Tech Lead
+tagline: Senior AI Platform Engineer
 description: >-
-  Senior SRE & Tech Lead at DataSnipper. 12+ years in software engineering, infrastructure
+  Senior AI Platform Engineer at Scale Computing. 12+ years in software engineering, infrastructure
   automation, and security. Creator of the Terraform Provider for MinIO (13M+ users).
   Azure, Kubernetes, SOC 2, AI Reliability Engineering.
 url: "https://amandasouza.app"
@@ -13,9 +13,9 @@ lang: en
 author:
   name: Amanda Souza
   email: amanda@amandasouza.app
-  title: Senior SRE & Tech Lead
-  company: DataSnipper
-  location: "Amsterdam, Netherlands"
+  title: Senior AI Platform Engineer
+  company: Scale Computing
+  location: "João Pessoa, Brazil"
   linkedin: amandasouzas
   github: aminueza
   medium: aminueza
