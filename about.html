@@ -12,12 +12,12 @@ description: "Senior AI Platform Engineer & Tech Lead at Scale Computing. 12+ ye
                     <h2 class="heading">About Me</h2>
                     <div class="content">
                         <p>Senior AI Platform Engineer & Tech Lead with 12+ years in software engineering, infrastructure automation, and information security, with a security background spanning back to NSA-sponsored research in 2014.</p>
-                        <p>Currently Tech Lead of the AI team at Scale Computing, where I founded the company's AI initiative from zero and lead the technical direction and end-to-end delivery of production AI platform work, owning architecture across AI/ML, data, and cloud infrastructure.</p>
+                        <p>Currently Tech Lead of the AI team at Scale Computing, where I founded the company's AI initiative from zero and lead the technical direction and end-to-end delivery of production AI platform work: RAG systems, AI agents and the harnesses that run them, and evaluation-gated releases. I own the architecture across AI/ML, data, and cloud infrastructure.</p>
                         <p>Previously Tech Lead of the SRE team at DataSnipper, where I architected the company's entire cloud infrastructure from the ground up on Azure, joining when no formal infrastructure existed, and led them from zero to full SOC 2 Type II compliance with zero findings across 2 consecutive audit cycles. Deployed and maintained DocuMine, DataSnipper's core AI product recognized as one of TIME's Best Inventions of 2025, serving 1.3M+ auditors in a $217B industry.</p>
                         <p>Before that, spent 4+ years at Microsoft, where I was promoted within 10 months from SRE (Skype/Teams infrastructure) to Senior Software Engineer & Tech Lead on the Azure DevOps team, building internal tools adopted by 20K+ engineers.</p>
-                        <p>Creator and maintainer of the open-source <a href="https://registry.terraform.io/providers/aminueza/minio" target="_blank" rel="noopener">Terraform Provider for MinIO</a>, downloaded 23M times worldwide.</p>
+                        <p>Creator and maintainer of the open-source <a href="https://registry.terraform.io/providers/aminueza/minio" target="_blank" rel="noopener">Terraform Provider for MinIO</a>, downloaded 23M times worldwide. Also the author of <a href="https://github.com/aminueza/Keyfence" target="_blank" rel="noopener">Keyfence</a>, a local proxy that keeps secrets out of LLM requests, and <a href="https://github.com/aminueza/dssp-protocol" target="_blank" rel="noopener">DSSP</a>, an open protocol for processing sensitive documents inside attested enclaves.</p>
                         <p>Published researcher (ACM/IEEE UCC 2017) on secure cloud computing alongside TU Dresden and Imperial College London. Selected speaker at the 9th Annual Global Women in Leadership Summit (Amsterdam, 2025). Recipient of DataSnipper's "Power in Patternship" Award and Microsoft Global Hackathon 2023 Honorable Mention.</p>
-                        <p><strong>Core expertise:</strong> AI platform engineering (retrieval, evaluation, quality and safety), AWS and Azure infrastructure, Terraform/IaC, Kubernetes, SOC 2 compliance, AI Reliability Engineering (AIRE), observability, and security automation.</p>
+                        <p><strong>Core expertise:</strong> AI platform engineering (retrieval, evaluation, quality and safety), LLM security, AWS and Azure infrastructure, Terraform/OpenTofu, policy-as-code, Kubernetes, SOC 2 compliance, AI Reliability Engineering (AIRE), observability, and security automation.</p>
                     </div><!--//content-->
                 </div><!--//section-inner-->
             </section><!--//section-->
@@ -228,16 +228,75 @@ description: "Senior AI Platform Engineer & Tech Lead at Scale Computing. 12+ ye
                     <div class="content">
                         <div class="item">
                             <h3 class="title"><a href="https://registry.terraform.io/providers/aminueza/minio" target="_blank" rel="noopener">Terraform Provider for MinIO</a> <span class="label label-theme">23M downloads</span></h3>
-                            <p>Creator and maintainer of the official Terraform provider for MinIO, enabling Infrastructure-as-Code for S3-compatible object storage. Downloaded 23M times worldwide across enterprise and open-source environments.</p>
+                            <p>Creator and maintainer of the official Terraform provider for MinIO, enabling Infrastructure-as-Code for MinIO and S3-compatible object storage such as Cloudflare R2, Backblaze B2, Hetzner, and DigitalOcean Spaces. Downloaded 23M times worldwide across enterprise and open-source environments.</p>
                             <ul>
                                 <li>Published on the <a href="https://registry.terraform.io/providers/aminueza/minio" target="_blank" rel="noopener">Terraform Registry</a> as a verified community provider.</li>
                                 <li>Supports full lifecycle management of MinIO resources: buckets, policies, users, service accounts, and IAM.</li>
                                 <li>Built in Golang using the Terraform Plugin SDK.</li>
+                                <li>340+ stars, 110+ forks, 140+ releases, and 75+ contributors on GitHub.</li>
                             </ul>
                             <p>
                                 <a class="more-link" href="https://github.com/aminueza/terraform-provider-minio" target="_blank" rel="noopener"><i class="fa fa-github"></i> View on GitHub</a>
                                 &nbsp;&middot;&nbsp;
                                 <a class="more-link" href="https://registry.terraform.io/providers/aminueza/minio" target="_blank" rel="noopener"><i class="fa fa-external-link"></i> Terraform Registry</a>
+                            </p>
+                        </div>
+                        <div class="item">
+                            <h3 class="title"><a href="https://github.com/aminueza/Keyfence" target="_blank" rel="noopener">Keyfence</a> <span class="label label-theme">LLM Security</span></h3>
+                            <p>Local proxy that keeps API keys and secrets out of LLM requests. It checks every request to an AI provider before it leaves the machine and blocks, redacts, or placeholder-swaps the secrets it finds.</p>
+                            <ul>
+                                <li>Works with Claude Code, Cursor, Codex, Aider, and any tool built on the Python or Node SDKs.</li>
+                                <li>Registers secrets from .env files and credential stores as hashes only, so the values never reach the model.</li>
+                                <li>Built in Python, MIT licensed.</li>
+                            </ul>
+                            <p>
+                                <a class="more-link" href="https://github.com/aminueza/Keyfence" target="_blank" rel="noopener"><i class="fa fa-github"></i> View on GitHub</a>
+                            </p>
+                        </div>
+                        <div class="item">
+                            <h3 class="title"><a href="https://github.com/aminueza/dssp-protocol" target="_blank" rel="noopener">Document Sovereignty Protocol &amp; Privacy (DSSP)</a> <span class="label label-theme">Open Protocol</span></h3>
+                            <p>Open standard for processing sensitive documents without the documents leaving the owner's infrastructure. Processing runs in attested enclaves and only structured, PII-redacted results come out.</p>
+                            <ul>
+                                <li>Defines manifests, contracts, PII redaction, enclave attestation, result scanning, and Merkle-chained audit trails.</li>
+                                <li>Includes the specification, an OpenAPI 3.1 definition, a reference gateway in Go, scanners, test vectors, and a Docker demo.</li>
+                                <li>Apache 2.0 licensed.</li>
+                            </ul>
+                            <p>
+                                <a class="more-link" href="https://github.com/aminueza/dssp-protocol" target="_blank" rel="noopener"><i class="fa fa-github"></i> View on GitHub</a>
+                            </p>
+                        </div>
+                        <div class="item">
+                            <h3 class="title"><a href="https://github.com/aminueza/cloudlens" target="_blank" rel="noopener">CloudLens</a> <span class="label label-theme">Multi-cloud</span></h3>
+                            <p>AI-powered network intelligence platform that monitors cloud topology across AWS, Azure, and GCP.</p>
+                            <ul>
+                                <li>Detects topology changes, runs health checks, evaluates compliance, and analyzes blast radius.</li>
+                                <li>Gives SREs AI-generated insights on the state of the network.</li>
+                                <li>Built in Python, MIT licensed.</li>
+                            </ul>
+                            <p>
+                                <a class="more-link" href="https://github.com/aminueza/cloudlens" target="_blank" rel="noopener"><i class="fa fa-github"></i> View on GitHub</a>
+                            </p>
+                        </div>
+                        <div class="item">
+                            <h3 class="title"><a href="https://github.com/aminueza/opentofu-security-policies" target="_blank" rel="noopener">OpenTofu Security Policies</a> <span class="label label-theme">Policy-as-Code</span></h3>
+                            <p>Ready-to-use OPA/Rego security policies for OpenTofu plans, converted from Checkov checks. They detect security misconfigurations before the infrastructure is deployed.</p>
+                            <ul>
+                                <li>59 checks across ECS, S3, IAM, RDS, EC2, security groups, CloudTrail, KMS, Lambda, ELB, CloudWatch, and SQS/SNS.</li>
+                                <li>Apache 2.0 licensed.</li>
+                            </ul>
+                            <p>
+                                <a class="more-link" href="https://github.com/aminueza/opentofu-security-policies" target="_blank" rel="noopener"><i class="fa fa-github"></i> View on GitHub</a>
+                            </p>
+                        </div>
+                        <div class="item">
+                            <h3 class="title"><a href="https://github.com/aminueza/azure-devops-extension-mock" target="_blank" rel="noopener">azure-devops-extension-mock</a> <span class="label label-theme">npm package</span></h3>
+                            <p>Jest mock for the Azure DevOps Extension SDK and REST API. It lets teams unit-test Azure DevOps web extensions without a live organization.</p>
+                            <ul>
+                                <li>Built in TypeScript with no runtime dependencies.</li>
+                                <li>MIT licensed.</li>
+                            </ul>
+                            <p>
+                                <a class="more-link" href="https://github.com/aminueza/azure-devops-extension-mock" target="_blank" rel="noopener"><i class="fa fa-github"></i> View on GitHub</a>
                             </p>
                         </div>
                     </div><!--//content-->
